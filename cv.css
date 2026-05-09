@@ -1,0 +1,79 @@
+/* NAVBAR FLEX */
+.nav-flex {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+/* GRID PRINCIPAL */
+.cv-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* PROFILE (FLEXBOX) */
+.profile {
+    grid-column: span 2;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile img {
+    border-radius: 50%;
+}
+
+/* SECTIUNI */
+.skills, .projects, .contact {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* CARDS GRID */
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+/* CARD FLEX */
+.card {
+    background: #f0ebff;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* CARD SPECIAL */
+.highlight {
+    background: #3b2a6d;
+    color: white;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .cv-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
